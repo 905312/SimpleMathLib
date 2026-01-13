@@ -1,0 +1,11 @@
+C:\Users\Наиль\Desktop\project\SimpleMathLib\bin\Debug\net8.0\SimpleMathLib.deps.json
+C:\Users\Наиль\Desktop\project\SimpleMathLib\bin\Debug\net8.0\SimpleMathLib.dll
+C:\Users\Наиль\Desktop\project\SimpleMathLib\bin\Debug\net8.0\SimpleMathLib.pdb
+C:\Users\Наиль\Desktop\project\SimpleMathLib\obj\Debug\net8.0\SimpleMathLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Наиль\Desktop\project\SimpleMathLib\obj\Debug\net8.0\SimpleMathLib.AssemblyInfoInputs.cache
+C:\Users\Наиль\Desktop\project\SimpleMathLib\obj\Debug\net8.0\SimpleMathLib.AssemblyInfo.cs
+C:\Users\Наиль\Desktop\project\SimpleMathLib\obj\Debug\net8.0\SimpleMathLib.csproj.CoreCompileInputs.cache
+C:\Users\Наиль\Desktop\project\SimpleMathLib\obj\Debug\net8.0\SimpleMathLib.dll
+C:\Users\Наиль\Desktop\project\SimpleMathLib\obj\Debug\net8.0\refint\SimpleMathLib.dll
+C:\Users\Наиль\Desktop\project\SimpleMathLib\obj\Debug\net8.0\SimpleMathLib.pdb
+C:\Users\Наиль\Desktop\project\SimpleMathLib\obj\Debug\net8.0\ref\SimpleMathLib.dll
